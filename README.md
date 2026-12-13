@@ -1,7 +1,9 @@
 # Speaker
-![Bygg og deploy app](https://github.com/navikt/helse-speaker/actions/workflows/main.yml/badge.svg)
+![Bygg og deploy app](https://github.com/navikt/sp-speaker/actions/workflows/main.yml/badge.svg)
 
 Publiserer definisjonene av varsler til saksbehandleren når de endres i Sanity. Tekstene redigeres i [Spalten](https://github.com/navikt/helse-spalten), og Spesialist bruker dem når varslene vises i Speil.
+
+Imaget heter `sp-speaker` som repoet, men Nais-applikasjonen heter av historiske grunner `speaker` og ikke `sp-speaker`.
 
 ## Hva appen gjør
 
