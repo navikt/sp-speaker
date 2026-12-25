@@ -1,7 +1,7 @@
 [versions]
 # Må følge Kotlin-versjonen som no.nav.sykepenger.gradle-plugins.kotlin-pluginen bruker
 kotlin = "2.5.0"
-ktor = "3.6.2"
+ktor = "3.6.3"
 sykepengerGradlePlugins = "20261214.0829"
 
 [libraries]
@@ -18,7 +18,7 @@ ktor-server-core = { module = "io.ktor:ktor-server-core", version.ref = "ktor" }
 
 google-cloud-storage = "com.google.cloud:google-cloud-storage:2.82.0"
 kafka-clients = "org.apache.kafka:kafka-clients:4.4.0"
-logback-classic = "ch.qos.logback:logback-classic:1.6.9"
+logback-classic = "ch.qos.logback:logback-classic:1.6.10"
 logstash-logback-encoder = "net.logstash.logback:logstash-logback-encoder:9.0"
 
 [bundles]
